@@ -1,0 +1,12 @@
+{
+  "name": "gemini-image",
+  "version": "1.0.0",
+  "description": "Generate or edit images with Google Gemini (Nano Banana) models: concept art, image-to-3D turnarounds, textures, icons, UI art.",
+  "author": { "name": "STmihan", "url": "https://github.com/STmihan" },
+  "homepage": "https://github.com/STmihan/gemini-image",
+  "repository": "https://github.com/STmihan/gemini-image",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.jpg",
+  "keywords": ["gemini", "nano-banana", "image-generation", "skill"],
+  "skills": ["./"]
+}

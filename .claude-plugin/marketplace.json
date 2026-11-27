@@ -1,0 +1,12 @@
+{
+  "name": "gemini-image",
+  "owner": { "name": "STmihan", "url": "https://github.com/STmihan" },
+  "description": "Gemini image generation skill for Claude Code",
+  "plugins": [
+    {
+      "name": "gemini-image",
+      "source": "./",
+      "description": "Generate or edit images with Google Gemini (Nano Banana) models: concept art, image-to-3D turnarounds, textures, icons, UI art."
+    }
+  ]
+}
