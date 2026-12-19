@@ -70,14 +70,14 @@ Ask your agent for an image in plain words, for example "generate a 2K 16:9 conc
 
 ```bash
 uv run --quiet scripts/gemini_image.py \
-  --model gemini-3.1-flash-image --aspect 16:9 --size 2K \
+  --model gemini-nano-banana-3 --aspect 16:9 --size 2K \
   --out art/outpost.png \
   --prompt "Concept art of a desert outpost at dusk"
 ```
 
 | Option | Values |
 |---|---|
-| `--model` | `gemini-3.1-flash-image` (default choice), `gemini-3.1-flash-lite-image`, `gemini-nano-banana-2.1`, `gemini-3-pro-image`, `gemini-2.5-flash-image` |
+| `--model` | `gemini-nano-banana-3` (default choice), `gemini-3.1-flash-image`, `gemini-3.1-flash-lite-image`, `gemini-nano-banana-2.1`, `gemini-3-pro-image`, `gemini-2.5-flash-image` |
 | `--aspect` | `1:1`, `2:3`, `3:2`, `3:4`, `4:3`, `4:5`, `5:4`, `9:16`, `16:9`, `21:9` |
 | `--size` | `1K`, `2K`, `4K` (pixel area; `2K` at `16:9` is 2752×1536) |
 | `--prompt` / `--prompt-file` | Prompt text, or a UTF-8 file with it |

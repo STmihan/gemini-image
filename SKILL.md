@@ -5,7 +5,7 @@ license: MIT
 compatibility: Requires uv (https://docs.astral.sh/uv/), network access and a GEMINI_API_KEY environment variable.
 metadata:
   author: STmihan
-  version: "1.0.0"
+  version: "1.1.0"
   repository: https://github.com/STmihan/gemini-image
 ---
 
@@ -27,7 +27,7 @@ Paths are relative to the directory that contains this SKILL.md (`<skill-dir>` b
 
 ```bash
 uv run --quiet <skill-dir>/scripts/gemini_image.py \
-  --model gemini-3.1-flash-image --aspect 1:1 --size 1K \
+  --model gemini-nano-banana-3 --aspect 1:1 --size 1K \
   --out <project>/art/<name>.png \
   --prompt "..."
 ```
@@ -45,10 +45,11 @@ The script prints `saved <path>` for each image and any text the model returns. 
 
 | Model | Name | Use |
 |---|---|---|
-| `gemini-3.1-flash-image` | Nano Banana 2 | Default: good quality, fast, cheap. |
+| `gemini-nano-banana-3` | Nano Banana 3 | Default: newest and best quality; strongest at editing from references (keeps camera, framing and art style of a reference screenshot). About 25 s per 1K image. |
+| `gemini-3.1-flash-image` | Nano Banana 2 | Good quality, fast, cheap: many iterations. |
 | `gemini-3.1-flash-lite-image` | Nano Banana 2 Lite | Many cheap drafts. |
 | `gemini-nano-banana-2.1` | Nano Banana 2.1 | Newer flash tier; try when 2 misses detail. |
-| `gemini-3-pro-image` | Nano Banana Pro | Highest quality, text rendering, complex scenes; slower and pricier. |
+| `gemini-3-pro-image` | Nano Banana Pro | Text rendering, complex scenes; slower and pricier. |
 | `gemini-2.5-flash-image` | Nano Banana | Legacy. |
 
 ## Prompts for 3D pipelines
